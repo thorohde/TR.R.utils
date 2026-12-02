@@ -1,3 +1,13 @@
+#' Impute missing matrix values
+#'
+#' Replace missing values with the mean or median of their row, column, or
+#' combined row and column. In combined mode, values are filled sequentially,
+#' so earlier replacements can affect later ones.
+#'
+#' @param x A numeric matrix containing missing values.
+#' @param axis One of `"rows"`, `"cols"`, or `"both"`.
+#' @param fun Summary function to use: `"mean"` or `"median"`.
+#' @return The matrix with missing values replaced where a summary is available.
 #' @export
 
 impute_NAs <- function(x, axis = "both", fun = "mean") {

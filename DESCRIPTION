@@ -2,12 +2,12 @@ Package: TR.R.utils
 Title: What the Package Does (One Line, Title Case)
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
+    person("Thomas", "Rohde", email = "thomas.rohde@uni-bonn.de",
+           role = c("aut", "cre"), comment = c(ORCID = "0009-0004-5159-4635"))
 Description: What the package does (one paragraph).
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 8.0.0
 Imports: 
     data.table,
     ggplot2,
@@ -19,3 +19,4 @@ Imports:
     rstudioapi,
     stats,
     utils
+Config/roxygen2/version: 8.1.2

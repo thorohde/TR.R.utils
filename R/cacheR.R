@@ -1,3 +1,16 @@
+#' Cache an R object
+#'
+#' Evaluate an expression and save its result as an RDS file. If the file
+#' already exists, optionally return its contents instead of evaluating the
+#' expression.
+#'
+#' @param . Expression to evaluate if the cache file does not exist.
+#' @param fname File name without the `.rds` extension.
+#' @param dir Directory in which to store the cache file. Created if needed.
+#' @param import If `TRUE`, read an existing cache file. If `FALSE`, skip it.
+#' @param verbose If `TRUE`, report whether the object is read, skipped, or cached.
+#' @return The cached or newly computed object, or `NULL` if an existing file
+#'   is skipped.
 #' @export cacheR
 
 ## ---- cacheR function ----

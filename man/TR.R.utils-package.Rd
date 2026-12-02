@@ -4,9 +4,11 @@
 \name{TR.R.utils-package}
 \alias{TR.R.utils}
 \alias{TR.R.utils-package}
-\title{TR.R.utils: What the Package Does (One Line, Title Case)}
+\title{TR.R.utils: Utility Functions for R Workflows}
 \description{
-What the package does (one paragraph).
+Provides utility functions for common R workflows, including caching objects,
+downloading files, working with arrays and missing values, and adding reference
+lines to plots.
 }
 \author{
 \strong{Maintainer}: Thomas Rohde \email{thomas.rohde@uni-bonn.de} (\href{https://orcid.org/0009-0004-5159-4635}{ORCID})

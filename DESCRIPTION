@@ -1,10 +1,12 @@
 Package: TR.R.utils
-Title: What the Package Does (One Line, Title Case)
+Title: Utility Functions for R Workflows
 Version: 0.0.0.9000
 Authors@R: 
     person("Thomas", "Rohde", email = "thomas.rohde@uni-bonn.de",
            role = c("aut", "cre"), comment = c(ORCID = "0009-0004-5159-4635"))
-Description: What the package does (one paragraph).
+Description: Provides utility functions for common R workflows, including
+    caching objects, downloading files, working with arrays and missing values,
+    and adding reference lines to plots.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
